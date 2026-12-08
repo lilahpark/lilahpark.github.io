@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>박보라 · 백엔드 개발자</title>
+<meta name="description" content="결제·인증·소셜·통계 도메인을 구축부터 운영까지 맡아 온 백엔드 개발자 박보라의 이력서입니다.">
+<meta property="og:title" content="박보라 · 백엔드 개발자">
+<meta property="og:description" content="결제와 계정처럼 서비스의 중심이 되는 기능을 끝까지 책임져 온 백엔드 개발자입니다.">
+<meta property="og:type" content="profile">
+<script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<button class="toggle" id="theme-toggle" aria-label="화면 모드 전환">◐</button>
+
+<div class="shell">
+<div class="layout">
+
+  <nav class="rail" aria-label="섹션 바로가기">
+    <div class="rail-inner">
+      <a href="#intro">01 INTRO</a>
+      <a href="#career">02 CAREER</a>
+      <a href="#work">03 WORK</a>
+      <a href="#project">04 PROJECT</a>
+      <a href="#skills">05 SKILLS</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <header class="hero">
+      <p class="eyebrow">박보라 · 백엔드 개발자 · 3년차</p>
+      <h1>결제와 계정처럼 서비스의 중심이 되는 기능을, 끝까지 책임져 왔습니다</h1>
+      <p class="lede">돈이 오가는 계산에서 시작해 인앱결제와 회원 계정까지, 신뢰가 걸린 도메인을 이어서 맡아 왔습니다. 최근에는 백엔드 2명 체제에서 결제·인증·소셜·통계 4개 도메인을 구축부터 출시 후 운영까지 담당했습니다.</p>
+
+      <ul class="contact">
+        <li><a href="https://github.com/lilahpark">GitHub</a></li>
+        <li><a href="#" id="mail-link" data-u="lilahpark.dev" data-d="gmail.com">Email</a></li>
+        <li><a href="#" onclick="window.print();return false;">PDF 저장</a></li>
+      </ul>
+
+      <div class="metrics">
+        <div class="metric"><b><em>4</em>개 도메인</b><span>결제 · 인증 · 소셜 · 통계를 설계부터 운영까지</span></div>
+        <div class="metric"><b><em>0</em>건</b><span>환불 경합 시 재화 이중 차감 사고</span></div>
+        <div class="metric"><b><em>2</em>개 스토어</b><span>구글 · 애플 결제를 공통 인터페이스로 추상화</span></div>
+      </div>
+    </header>
+
+    <section id="intro">
+      <div class="sec-head"><span class="sec-num">01</span><span class="sec-title">Introduction</span><span class="sec-rule"></span></div>
+      <div class="body-copy">
+        <p>설계할 때는 같은 요청이 동시에 들어오거나 여러 서버가 같은 일을 하는 상황을 먼저 따집니다. 정답처럼 보이는 기술보다 지금 서비스 규모에 맞는 방식을 고르고, 그 선택으로 무엇을 감수하는지 분명히 합니다. 그리고 만든 기능이 사용자 이탈, 고객 문의, 비용에 어떤 차이를 만들지까지 함께 생각합니다.</p>
+        <p>여기서 끝나지 않고 사용자 경험까지 기획합니다. 이메일 입력과 중복 확인을 거쳐야 했던 가입 과정을 버튼 한 번으로 줄이자고 제안해, 실제 앱에 반영했습니다.</p>
+        <p>더 많은 사람이 믿고 쓰는 서비스에서도, 그 아래를 단단하고 따뜻하게 받치는 개발자가 되고 싶습니다.</p>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="sec-head"><span class="sec-num">03</span><span class="sec-title">Work Experience</span><span class="sec-rule"></span></div>
+
+      <div class="company">
+        <h3>언더핀</h3><span>백엔드 · 2025.11 — 2026.07</span>
+      </div>
+
+      <article class="project">
+        <h4>인앱결제 및 환불 처리 시스템 구축</h4>
+        <p class="meta">2026.02 — 2026.05 · 5명 · 결제 도메인 주 담당</p>
+        <p class="summary-line">앱 내 재화를 구글·애플 스토어 결제로 팔면서, 환불이 나도 재화가 중복 지급되거나 회수되지 않는 사고를 막아야 했습니다. 결제 검증부터 환불 재화 회수까지 돈과 재화가 어긋나지 않는 구조를 설계했습니다.</p>
+
+        <div class="pmetrics">
+          <div><b>0건</b><span>재화 이중 차감 사고</span></div>
+          <div><b>1회 ↓</b><span>정상 결제 1건당 DB 쿼리</span></div>
+          <div><b>자동화</b><span>스토어 직접 환불 건 재화 회수</span></div>
+        </div>
+
+        <ul class="stack">
+          <li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Aurora PostgreSQL</li><li>Google Play Developer API</li><li>App Store Server API</li><li>GCP Pub/Sub</li>
+        </ul>
+
+        <details>
+          <summary>상세 보기</summary>
+          <div class="detail">
+            <h5>한 일</h5>
+            <ul>
+              <li>관리자 환불과 스토어 환불 알림이 동시에 들어와도 DB 조건부 갱신으로 한 번만 회수하고, 스토어 환불 웹훅으로 재화를 자동 회수</li>
+              <li>결제 원장과 스토어 영수증을 분리해 설계하고, 같은 영수증이 반복 전송돼도 DB 제약으로 재화를 한 번만 지급</li>
+              <li>애플·구글 결제 검증을 공통 인터페이스로 추상화해, 스토어가 늘어도 결제 처리 로직을 수정하지 않는 구조로 구축</li>
+              <li>구글 구매 승인 기한, 애플 알림 서명 검증·소비 정보 회신 등 스토어별 정책을 반영하고 운영 환경의 테스트 결제 유입 차단</li>
+              <li>환경별 스토어 인증 키 관리 체계를 정비</li>
+            </ul>
+            <h5>결과</h5>
+            <ul>
+              <li>환불 경합 시 사용자 재화가 이중으로 차감되던 사고를 0건으로 제거해, 결제 CS 분쟁과 사용자 신뢰 하락 요인 차단</li>
+              <li>스토어 직접 환불 건의 재화 회수를 자동화해, 수동 대응 없이 무상 재화가 빠져나가는 경로 차단</li>
+              <li>구글 3일 내 구매 승인과 애플 소비 정보 회신을 연동해, 자동 환불·재화 소진 후 환불로 인한 매출 손실 위험에 대응</li>
+              <li>중복 확인용 조회를 없애 정상 결제 1건당 DB 쿼리 1회 감소, 중복 재요청도 오류 없이 처리</li>
+            </ul>
+          </div>
+        </details>
+      </article>
+
+      <article class="project" style="opacity:.42">
+        <h4>소셜 로그인·계정 연동 및 탈퇴·개인정보 파기 정책 구축</h4>
+        <p class="meta">2025.11 — 2026.04 · 5명 · 인증·계정 도메인 주 담당</p>
+        <p class="summary-line">※ 나머지 프로젝트 7개는 같은 형식으로 채워집니다. 이번 미리보기에서는 첫 번째 카드만 완성했습니다.</p>
+      </article>
+
+    </section>
+
+    <footer>© 2026 박보라 · 이 페이지는 의존성 없는 HTML과 CSS로 만들었습니다</footer>
+
+  </main>
+</div>
+</div>
+
+<script>
+var tg = document.getElementById('theme-toggle');
+tg.addEventListener('click', function () {
+  var dark = document.documentElement.getAttribute('data-theme') === 'dark';
+  document.documentElement.setAttribute('data-theme', dark ? 'light' : 'dark');
+  localStorage.setItem('theme', dark ? 'light' : 'dark');
+});
+var m = document.getElementById('mail-link');
+m.href = 'mailto:' + m.dataset.u + '@' + m.dataset.d;
+window.addEventListener('beforeprint', function () {
+  document.querySelectorAll('details').forEach(function (d) { d.open = true; });
+});
+</script>
+</body>
+</html>
