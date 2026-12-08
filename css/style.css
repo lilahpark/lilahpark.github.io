@@ -201,3 +201,5 @@ footer { margin-top: 80px; border-top: 1px solid var(--rule); padding: 28px 0 70
 .career-role { color: var(--muted); font-size: 13px; }
 .career-row p { margin: 4px 0 0; color: var(--muted); font-size: 14.5px; }
 @media (max-width: 560px) { .career-row { grid-template-columns: 1fr; gap: 6px; } }
+
+@media (max-width: 560px) { summary .count { display: none; } }

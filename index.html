@@ -93,9 +93,9 @@
         </div>
         <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Aurora PostgreSQL</li><li>Google Play Developer API</li><li>App Store Server API</li><li>GCP Pub/Sub</li></ul>
         <details>
-          <summary>상세 보기<span class="count">한 일 6 · 결과 5</span></summary>
+          <summary>상세 보기<span class="count">Experience 6 · Achievement 5</span></summary>
           <div class="detail">
-            <h5>한 일</h5>
+            <h5>Experience</h5>
             <ul>
               <li>관리자 환불과 스토어 환불 알림이 동시에 들어와도 DB 조건부 갱신으로 한 번만 회수하고, 스토어 환불 웹훅으로 재화를 자동 회수</li>
               <li>결제 원장과 스토어 영수증을 분리해 설계하고, 같은 영수증이 반복 전송돼도 DB 제약으로 재화를 한 번만 지급</li>
@@ -104,7 +104,7 @@
               <li>외부 호출을 DB 트랜잭션과 WebFlux 요청 처리 스레드에서 분리하고 타임아웃·재시도를 적용해, 스토어 응답 지연이 서비스 장애로 번지지 않게 설계</li>
               <li>환경별 스토어 인증 키 관리 체계를 정비</li>
             </ul>
-            <h5>결과</h5>
+            <h5>Achievement</h5>
             <ul>
               <li>환불 경합 시 사용자 재화가 이중으로 차감되던 사고를 0건으로 제거해, 결제 CS 분쟁과 사용자 신뢰 하락 요인 차단</li>
               <li>스토어 직접 환불 건의 재화 회수를 자동화해, 수동 대응 없이 무상 재화가 빠져나가는 경로 차단</li>
@@ -127,9 +127,9 @@
         </div>
         <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Spring Security</li><li>OIDC</li><li>JWT</li><li>Redis (ElastiCache Valkey)</li><li>Aurora PostgreSQL</li><li>ShedLock</li></ul>
         <details>
-          <summary>상세 보기<span class="count">한 일 6 · 결과 6</span></summary>
+          <summary>상세 보기<span class="count">Experience 6 · Achievement 6</span></summary>
           <div class="detail">
-            <h5>한 일</h5>
+            <h5>Experience</h5>
             <ul>
               <li>구글·애플 로그인 토큰의 서명·발급처·만료를 서버에서 직접 검증하고, 공개키에 1시간 캐시와 3초 타임아웃 적용</li>
               <li>이메일 대신 변하지 않는 소셜 고유 ID로 계정을 식별하고, 같은 이메일의 기존 회원은 인증된 이메일일 때만 사용자 확인을 거쳐 연동</li>
@@ -138,7 +138,7 @@
               <li>재화 이관과 개인정보 파기를 단계별 배치로 분리하고, 분산 잠금으로 다중 서버에서도 단일 실행 보장</li>
               <li>비밀번호는 BCrypt와 Pepper로 저장하고, 재설정 요청에는 가입 여부와 관계없이 동일한 응답을 주며 소셜 가입자에게는 가입 수단 안내</li>
             </ul>
-            <h5>결과</h5>
+            <h5>Achievement</h5>
             <ul>
               <li>위조 토큰을 이용한 계정 탈취 경로를 막아 회원 재화를 보호하고, 공개키 캐시로 로그인 검증 대부분을 외부 호출 없이 처리해 구글·애플 지연 시에도 로그인 가용성 유지</li>
               <li>계정 오연동과 중복 계정을 막아 결제·포인트·활동 이력을 한 계정에 모으고, 계정 중복 문의 요인 차단</li>
@@ -162,9 +162,9 @@
         </div>
         <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Aurora PostgreSQL (JSONB)</li><li>FCM</li></ul>
         <details>
-          <summary>상세 보기<span class="count">한 일 6 · 결과 6</span></summary>
+          <summary>상세 보기<span class="count">Experience 6 · Achievement 6</span></summary>
           <div class="detail">
-            <h5>한 일</h5>
+            <h5>Experience</h5>
             <ul>
               <li>팔로우를 끊었다 다시 맺어도 관계가 꼬이지 않도록, 요청·수락·해제를 관계의 상태 변화로 관리하고 끊긴 시점을 남기도록 테이블 설계</li>
               <li>팔로워·팔로잉 최신순, 나를 차단한 사용자 조회, 안 읽은 알림 수 등 실제 조회 패턴에 맞춰 복합·부분 인덱스를 설계해, 목록이 길어져도 정렬 없이 필요한 개수만 읽도록 구성</li>
@@ -173,7 +173,7 @@
               <li>iOS 백그라운드 푸시가 버려지지 않도록 APNs 규격 헤더를 반영하고, 무효 토큰은 발송 직후 정리하며, 블로킹 방식의 Firebase SDK 호출은 별도 스레드로 분리해 WebFlux 이벤트 루프를 보호</li>
               <li>서버는 알림 종류와 데이터만 보내고 앱이 언어별 문구를 구성하는 규격으로 다국어에 대응하고, 알림 종류별 수신 설정 제공</li>
             </ul>
-            <h5>결과</h5>
+            <h5>Achievement</h5>
             <ul>
               <li>팔로워 수를 중복 없이 정확하게 유지해 사용자가 믿을 수 있는 소셜 지표를 확보</li>
               <li>관계가 끊긴 시점을 남겨 관련 고객 문의에 바로 대응할 수 있는 기반 마련</li>
@@ -197,9 +197,9 @@
         </div>
         <ul class="stack"><li>Kotlin 1.9 (Coroutines)</li><li>Spring Boot 3.4 (WebFlux)</li><li>Redis (ElastiCache Valkey)</li><li>Aurora PostgreSQL</li></ul>
         <details>
-          <summary>상세 보기<span class="count">한 일 5 · 결과 5</span></summary>
+          <summary>상세 보기<span class="count">Experience 5 · Achievement 5</span></summary>
           <div class="detail">
-            <h5>한 일</h5>
+            <h5>Experience</h5>
             <ul>
               <li>이벤트가 몰려도 DB 부담이 함께 늘지 않도록, 이벤트를 바로 저장하지 않고 모아서 게시글 단위로 합산해 주기적으로 반영하도록 설계하고, 별도 메시지 시스템 대신 현재 인프라 규모에 맞는 방식을 택해 짧은 반영 지연을 감수</li>
               <li>여러 서버가 동시에 집계해도 통계가 빠지거나 두 번 쌓이지 않도록, 쌓인 이벤트를 한 서버만 통째로 가져가 처리하도록 설계</li>
@@ -207,7 +207,7 @@
               <li>앱이 행동마다 서버를 부르지 않도록 통계 전송을 묶음 방식으로 통합하고, 게시글별 반영을 독립적으로 처리해 일부 실패가 전체 집계를 멈추지 않도록 구성</li>
               <li>출시 후 치명적인 버그나 보안 문제가 생겨도 사용자를 안전한 버전으로 이끌 수 있도록, 앱 실행 시 강제·선택 업데이트를 단계별로 판단하고 잘못된 버전 정책은 등록 단계에서 막도록 설계</li>
             </ul>
-            <h5>결과</h5>
+            <h5>Achievement</h5>
             <ul>
               <li>게시글 상세 조회의 DB 쓰기를 1회에서 0회로 없애, 사용자가 몰려도 화면 로딩이 느려지지 않게 하고 DB 증설 없이 트래픽을 감당할 수 있어 인프라 비용 증가 요인 차단</li>
               <li>사용자 증가에 맞춰 서버를 늘려도 통계가 틀어지지 않아, 확장할 때마다 데이터를 보정하는 운영 비용 없이 믿을 수 있는 지표 유지</li>
@@ -227,15 +227,15 @@
         <p class="summary-line">인사 데이터가 여기저기서 어긋나고 업무가 수작업에 묶여 있어, 근태·급여·근무편성 흐름을 자동화하고 대용량 급여 처리의 병목을 걷어냈습니다.</p>
         <ul class="stack"><li>Java 17</li><li>Spring Boot</li><li>JPA / Hibernate</li><li>MySQL</li><li>REST API</li><li>Jenkins</li></ul>
         <details>
-          <summary>상세 보기<span class="count">한 일 3 · 결과 3</span></summary>
+          <summary>상세 보기<span class="count">Experience 3 · Achievement 3</span></summary>
           <div class="detail">
-            <h5>한 일</h5>
+            <h5>Experience</h5>
             <ul>
               <li>근태·급여·편성 업무 흐름을 자동화하는 핵심 API와 도메인 구조 설계를 주도</li>
               <li>복잡한 급여 흐름(계산 → 마감 → 전표처리)을 상태 기반 전이 구조로 모델링해, 처리 단계가 뒤섞이지 않도록 하고 유지보수 지점을 명확히 함</li>
               <li>JPA 사용 중 발생하던 N+1과 반복 조회 병목을 쿼리 튜닝·인덱싱으로 해소해 대용량 급여 데이터 처리를 안정화</li>
             </ul>
-            <h5>결과</h5>
+            <h5>Achievement</h5>
             <ul>
               <li>불필요한 조회를 줄여 API 응답 성능을 개선하고 시스템 부하를 낮춤</li>
               <li>월급여·근무편성 API를 사용자 업무 흐름에 맞춰 설계해 수작업으로 남아 있던 구간을 자동화</li>
@@ -251,9 +251,9 @@
         <p class="summary-line">임원 인사·성과 데이터를 수작업으로 취합해 검토하던 과정을, 조건별로 바로 조회되는 통계 API와 대시보드로 옮겼습니다. 민감한 인사 데이터라 누가 무엇을 볼 수 있는지가 함께 설계되어야 했습니다.</p>
         <ul class="stack"><li>Spring Boot</li><li>JPA / Hibernate</li><li>Spring Security</li><li>MS SQL</li><li>Thymeleaf</li><li>D3.js</li></ul>
         <details>
-          <summary>상세 보기<span class="count">한 일 5 · 결과 4</span></summary>
+          <summary>상세 보기<span class="count">Experience 5 · Achievement 4</span></summary>
           <div class="detail">
-            <h5>한 일</h5>
+            <h5>Experience</h5>
             <ul>
               <li>계열사·매출 구분 등 조건 필터를 적용한 임원 생산성 통계와 인재 트렌드 분석 API를 설계·구현해, 연도별 성과 추이와 신임 인재 현황을 바로 확인할 수 있게 지원</li>
               <li>KPI 항목과 분석 기준(연도·조직·직급)의 조합에 유연하게 대응하도록 정규화된 데이터 모델을 설계하고, 다차원 통계 처리 로직을 구현</li>
@@ -261,7 +261,7 @@
               <li>Spring Security 기반으로 역할·조직 단위 인가 처리 로직과 권한 모델을 구현해, 다중 조직과 사용자 유형에 맞는 기능 접근 제어 구조를 설계</li>
               <li>대량 조회·조인 기반 직원 정보 조회의 병목 원인을 분석하고, 조건 기반 인덱스 최적화와 쿼리 리팩토링으로 응답 성능을 개선</li>
             </ul>
-            <h5>결과</h5>
+            <h5>Achievement</h5>
             <ul>
               <li>수작업 데이터에 기대던 평가 분석 업무를 조건 필터 기반 통계 API와 KPI 대시보드로 전환해, 성과 추이 분석과 의사결정에 걸리던 시간을 단축</li>
               <li>조건별 지표를 화면에서 바로 비교할 수 있게 해, 텍스트 기반 보고 화면보다 실제 활용도가 올라감</li>
@@ -278,9 +278,9 @@
         <p class="summary-line">현장에서 쓰는 운영 플랫폼을 맡아, 돈이 어긋나던 정산 로직과 입력 오류가 잦던 태블릿 화면, 흐름이 보이지 않던 재고를 차례로 고쳤습니다. 사용자 행동과 현장 피드백을 근거로 삼은 첫 경험입니다.</p>
         <ul class="stack"><li>Java</li><li>Spring Framework</li><li>MS SQL</li><li>JavaScript</li></ul>
         <details>
-          <summary>상세 보기<span class="count">한 일 5 · 결과 5</span></summary>
+          <summary>상세 보기<span class="count">Experience 5 · Achievement 5</span></summary>
           <div class="detail">
-            <h5>한 일</h5>
+            <h5>Experience</h5>
             <ul>
               <li>정산 로직의 오류 조건을 재정의하고 테스트 기반으로 개선해 계산 정확도를 높임</li>
               <li>태블릿 기반 현장 업무에서 사용자 행동 패턴을 분석해 이벤트 충돌과 입력 오류가 잦은 구간을 식별하고, 상태 기반 UI 전이 로직을 설계·구현</li>
@@ -288,7 +288,7 @@
               <li>품목 마스터 구조를 확장해 위치 기반 재고 흐름을 개선하고 분류 체계를 정리</li>
               <li>통계 리포트의 조건 필터링 사용성을 개선하고 필터 우선순위 정렬을 최적화</li>
             </ul>
-            <h5>결과</h5>
+            <h5>Achievement</h5>
             <ul>
               <li>정산 오류를 막는 로직 개선으로 금전 데이터의 정합성을 확보하고, 내부 감사와 고객 신뢰 관련 리스크를 사전에 차단</li>
               <li>현장 태블릿 사용 중 작업이 끊기는 상황을 줄여 업무 연속성을 높이고, 사용자 피드백의 긍정 비율이 올라감</li>
@@ -309,9 +309,9 @@
         <p class="summary-line">에러 로그가 쌓이면 AI가 원인과 조치를 요약해 Slack으로 알려 주는 장애 대응 자동화입니다. 직접 운영해 보며 드러난 한계를 바탕으로, 핵심 흐름을 백엔드 서버로 옮겨 재설계하고 있습니다.</p>
         <ul class="stack"><li>Spring Boot 4 (Java 17)</li><li>Loki</li><li>Prometheus</li><li>Grafana Alerting</li><li>n8n</li><li>Google Gemini</li><li>Slack API</li><li>Docker Compose</li></ul>
         <details>
-          <summary>상세 보기<span class="count">한 일 5 · 결과 3</span></summary>
+          <summary>상세 보기<span class="count">Experience 5 · Achievement 3</span></summary>
           <div class="detail">
-            <h5>한 일</h5>
+            <h5>Experience</h5>
             <ul>
               <li>Logback에서 Loki로 로그를 바로 전송하고 앱·호스트·로그 레벨 라벨을 붙여, 에러 로그만 골라 조회할 수 있게 구성</li>
               <li>Docker Compose로 Prometheus·Loki·Grafana·n8n을 한 번에 띄우는 로컬 관측 환경 구성</li>
@@ -319,7 +319,7 @@
               <li>알림 시간대의 에러 로그를 Loki에서 조회해 에러 요약·원인 분석·조치 방안 형식으로 AI에 전달하고, 결과를 Slack 형식으로 바꿔 발송</li>
               <li>테스트용 엔드포인트로 NPE·재고 부족·커넥션 고갈 에러를 반복 발생시켜 전체 흐름을 검증</li>
             </ul>
-            <h5>결과</h5>
+            <h5>Achievement</h5>
             <ul>
               <li>에러 발생부터 원인 분석 리포트까지, 사람이 로그를 열어 보지 않아도 Slack으로 전달되는 흐름을 구축하고 실제 발송까지 확인</li>
               <li>운영해 보며 AI 호출이 실패하면 알림 전체가 끊기는 문제, 같은 에러마다 AI를 반복 호출하는 문제, 비용이 보이지 않아 사용량을 소진한 뒤에야 알게 되는 문제를 발견</li>
