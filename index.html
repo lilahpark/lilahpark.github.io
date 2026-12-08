@@ -86,7 +86,7 @@
       <article class="project">
         <h4>인앱결제 및 환불 처리 시스템 구축</h4>
         <p class="meta">2026.02 — 2026.05 · 5명 · 결제 도메인 주 담당</p>
-        <p class="summary-line">앱 내 재화를 구글·애플 스토어 결제로 판매하면서, 환불이 발생해도 재화가 중복 지급·미회수되는 사고를 막고 스토어 정책을 준수해야 함</p>
+        <p class="summary-line">앱 내 재화를 구글·애플 스토어 결제로 팔면서, 환불이 나도 재화가 중복 지급되거나 회수되지 않는 사고를 막아야 했습니다. 결제 검증부터 환불 재화 회수까지 돈과 재화가 어긋나지 않는 구조를 설계했습니다.</p>
         <div class="pmetrics">
           <div><b>0건</b><span>재화 이중 차감 사고</span></div>
           <div><b>1회 ↓</b><span>정상 결제 1건당 DB 쿼리</span></div>
@@ -96,8 +96,6 @@
         <details>
           <summary>상세 보기<span class="count">Experience 6 · Achievement 5</span></summary>
           <div class="detail">
-            <h5>역할</h5>
-            <p>구글·애플 결제 검증, 환불 처리, 스토어 알림(웹훅) 수신 구현</p>
             <h5>Experience</h5>
             <ul>
               <li>관리자 환불과 스토어 환불 알림이 동시에 들어와도 DB 조건부 갱신으로 한 번만 회수하고, 스토어 환불 웹훅으로 재화를 자동 회수</li>
@@ -122,7 +120,7 @@
       <article class="project">
         <h4>소셜 로그인·계정 연동 및 탈퇴·개인정보 파기 정책 구축</h4>
         <p class="meta">2025.11 — 2026.04 · 5명 · 인증·계정 도메인 주 담당</p>
-        <p class="summary-line">구글·애플 간편 로그인을 도입하면서 기존 이메일 회원과 계정이 겹치지 않게 하고, 탈퇴 회원의 재가입과 개인정보를 정책과 앱스토어 요건에 맞게 처리해야 함</p>
+        <p class="summary-line">구글·애플 간편 로그인을 도입하면서 기존 이메일 회원과 계정이 겹치지 않아야 했고, 탈퇴 회원의 재가입과 개인정보를 정책·앱스토어 요건에 맞게 처리해야 했습니다. 가입부터 탈퇴 후 개인정보 파기까지 계정의 전 생애주기를 전담해 설계했습니다.</p>
         <div class="pmetrics">
           <div><b>60분 1회</b><span>로그인마다 하던 공개키 조회</span></div>
           <div><b>3 → 1</b><span>로그인 경로별 탈퇴 판단 로직</span></div>
@@ -132,8 +130,6 @@
         <details>
           <summary>상세 보기<span class="count">Experience 6 · Achievement 6</span></summary>
           <div class="detail">
-            <h5>역할</h5>
-            <p>가입부터 소셜 계정 연동, 탈퇴 후 개인정보 파기까지 사용자 계정의 전 생애주기를 전담해 설계·구현</p>
             <h5>Experience</h5>
             <ul>
               <li>구글·애플 로그인 토큰의 서명·발급처·만료를 서버에서 직접 검증하고, 공개키에 1시간 캐시와 3초 타임아웃 적용</li>
@@ -159,7 +155,7 @@
       <article class="project">
         <h4>팔로우·차단 소셜 관계 및 활동 알림 시스템 구축</h4>
         <p class="meta">2025.11 — 2026.02 · 소셜·알림 도메인 주 담당</p>
-        <p class="summary-line">팔로우·좋아요·댓글 활동을 알려 재방문을 유도하되, 관계가 자주 바뀌는 소셜 기능에서 중복·원치 않는 알림과 iOS 푸시 유실을 막아야 함</p>
+        <p class="summary-line">팔로우·좋아요·댓글 활동을 알려 재방문을 유도하되, 관계가 자주 바뀌는 소셜 기능에서 중복·원치 않는 알림과 iOS 푸시 유실을 막아야 했습니다. 관계 설계부터 알림 생성, 수신 설정, 푸시 발송까지 전담했습니다.</p>
         <div class="pmetrics">
           <div><b>9종</b><span>카테고리별로 켜고 끄는 알림</span></div>
           <div><b>수신 복구</b><span>버려지던 iOS 백그라운드 푸시</span></div>
@@ -169,8 +165,6 @@
         <details>
           <summary>상세 보기<span class="count">Experience 6 · Achievement 6</span></summary>
           <div class="detail">
-            <h5>역할</h5>
-            <p>팔로우·차단 관계의 DB 설계부터 활동 알림 생성, 수신 설정, 푸시 발송까지 소셜 도메인 전반을 전담해 설계·구현</p>
             <h5>Experience</h5>
             <ul>
               <li>팔로우를 끊었다 다시 맺어도 관계가 중복되거나 꼬이지 않도록, 한 방향마다 관계를 하나만 두고 요청·수락·해제를 그 관계의 상태 변화로 관리하도록 테이블 설계</li>
@@ -196,7 +190,7 @@
       <article class="project">
         <h4>서비스 통계 수집 파이프라인 및 앱 업데이트 정책 구축</h4>
         <p class="meta">2026.05 — 2026.07 · 5명 · 통계 수집 파이프라인·앱 업데이트 정책 전담</p>
-        <p class="summary-line">게시글 조회·노출·시청 이벤트를 발생할 때마다 DB에 바로 쓰는 구조라 트래픽이 몰릴수록 DB 부담과 지표 부풀리기 위험이 커졌고, 출시 후 문제가 생긴 앱 버전에 즉시 대응할 장치가 필요했음</p>
+        <p class="summary-line">게시글 조회·노출·시청 이벤트를 발생할 때마다 DB에 바로 쓰는 구조라, 트래픽이 몰릴수록 DB 부담과 지표 부풀리기 위험이 커졌습니다. 수집부터 집계, DB 반영까지 파이프라인 전반을 다시 설계했습니다.</p>
         <div class="pmetrics">
           <div><b>1회 → 0회</b><span>게시글 상세 조회의 DB 쓰기</span></div>
           <div><b>단일 실행</b><span>여러 서버가 동시 집계해도 보장</span></div>
@@ -206,8 +200,6 @@
         <details>
           <summary>상세 보기<span class="count">Experience 5 · Achievement 5</span></summary>
           <div class="detail">
-            <h5>역할</h5>
-            <p>통계 이벤트의 수집부터 집계, DB 반영까지 파이프라인 전반을 재설계하고, 앱 업데이트 정책 판단과 등록 검증을 설계·구현</p>
             <h5>Experience</h5>
             <ul>
               <li>이벤트가 몰려도 DB 부담이 함께 늘지 않도록, 이벤트를 바로 저장하지 않고 모아서 게시글 단위로 합산해 주기적으로 반영하도록 설계하고, 별도 메시지 시스템 대신 현재 인프라 규모에 맞는 방식을 택해 짧은 반영 지연을 감수</li>
@@ -233,7 +225,7 @@
       <article class="project minor">
         <h4>EzMHR 인사시스템 플랫폼</h4>
         <p class="meta">2024.11 — 2025.03 · 6명 · 근태·급여·근무편성 기능 담당</p>
-        <p class="summary-line">인사시스템 데이터 일관성 문제 해결 및 업무 프로세스 자동화 개선</p>
+        <p class="summary-line">인사 데이터가 여기저기서 어긋나고 업무가 수작업에 묶여 있어, 근태·급여·근무편성 흐름을 자동화하고 대용량 급여 처리의 병목을 걷어냈습니다.</p>
         <div class="pmetrics cols-2">
           <div><b>1시간 ↓</b><span>근무편성 업무 등록 평균 소요 시간</span></div>
           <div><b>3단계</b><span>계산 → 마감 → 전표처리 상태 전이</span></div>
@@ -242,8 +234,6 @@
         <details>
           <summary>상세 보기<span class="count">Experience 3 · Achievement 3</span></summary>
           <div class="detail">
-            <h5>역할</h5>
-            <p>인사관리 시스템의 핵심 기능인 근태관리, 급여 관리, 근무편성 기능 개발 및 데이터 처리 성능 개선</p>
             <h5>Experience</h5>
             <ul>
               <li>근태/급여/편성 업무 흐름 자동화를 위한 핵심 API 및 도메인 구조 설계 주도</li>
@@ -263,7 +253,7 @@
       <article class="project minor">
         <h4>대기업 계열사 임원 인사이트 플랫폼</h4>
         <p class="meta">2024.03 — 2024.08 · 5명 · 통계 API·권한 인가 담당</p>
-        <p class="summary-line">대기업 계열사 통합 임원 인사·성과 데이터를 단일 플랫폼에서 모니터링할 수 있도록 시스템화. 기존 수동 데이터 기반 프로세스를 자동화하여, 인사 검토의 속도와 정확도, 데이터 보안성을 동시에 확보</p>
+        <p class="summary-line">임원 인사·성과 데이터를 수작업으로 취합해 검토하던 과정을, 조건별로 바로 조회되는 통계 API와 대시보드로 옮겼습니다. 민감한 인사 데이터라 누가 무엇을 볼 수 있는지가 함께 설계되어야 했습니다.</p>
         <div class="pmetrics cols-2">
           <div><b>18단계</b><span>조직·직급 기반 사용자 권한 등급</span></div>
           <div><b>0.6초 이내</b><span>1,000건 이상 복합 조건 통계 조회</span></div>
@@ -272,8 +262,6 @@
         <details>
           <summary>상세 보기<span class="count">Experience 5 · Achievement 5</span></summary>
           <div class="detail">
-            <h5>역할</h5>
-            <p>통계 API 설계 및 구현, 권한 인가 모델링, 데이터 처리 최적화, 경영진 교체 검토 절차 시스템화 핵심 기능을 주도적으로 개발. 대시보드 시각화 연동과 성능 개선 작업을 통해 사용자 경험 향상에 기여</p>
             <h5>Experience</h5>
             <ul>
               <li>조건 필터 기반(계열사/매출 구분)을 적용한 임원 생산성 통계 및 인재 트렌드 분석 API를 설계 및 구현하여, 연도별 성과 추이와 신임 인재 현황을 실시간으로 분석 가능하도록 지원</li>
@@ -297,7 +285,7 @@
       <article class="project minor">
         <h4>물류 렌탈·판매 운영 시스템 최적화</h4>
         <p class="meta">2022.12 — 2024.02 · 정산·재고·현장 UI 기능 담당</p>
-        <p class="summary-line">사용자 행동 분석과 현장 피드백을 기반으로, 계산 로직, 재고 흐름, UI 반응성 등 플랫폼 전반의 기능을 반복 개선. 실시간 처리 최적화 및 사용자 중심 구조를 체계화하여 업무 플랫폼 전면 최적화 수행</p>
+        <p class="summary-line">현장에서 쓰는 운영 플랫폼을 맡아, 돈이 어긋나던 정산 로직과 입력 오류가 잦던 태블릿 화면, 흐름이 보이지 않던 재고를 차례로 고쳤습니다. 사용자 행동과 현장 피드백을 근거로 삼은 첫 경험입니다.</p>
         <div class="pmetrics cols-2">
           <div><b>월 20시간 ↓</b><span>정산 수동 보정 처리 시간</span></div>
           <div><b>코드 수정 0</b><span>운영 정책이 바뀌어도 설정값만으로 대응</span></div>
