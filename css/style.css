@@ -73,7 +73,7 @@ h1 {
   word-break: keep-all;
 }
 h1 em { font-style: normal; color: var(--accent); }
-.subhead { font-size: 1.22rem; font-weight: 500; line-height: 1.65; letter-spacing: -0.015em; margin: 0 0 20px; max-width: 32em; word-break: keep-all; }
+.subhead { font-size: 1.22rem; font-weight: 500; line-height: 1.65; letter-spacing: -0.015em; margin: 0 0 38px; max-width: 32em; word-break: keep-all; }
 .pullquote {
   font-size: 1.22rem;
   line-height: 1.72;
