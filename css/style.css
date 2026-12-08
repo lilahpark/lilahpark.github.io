@@ -203,3 +203,7 @@ footer { margin-top: 80px; border-top: 1px solid var(--rule); padding: 28px 0 70
 @media (max-width: 560px) { .career-row { grid-template-columns: 1fr; gap: 6px; } }
 
 @media (max-width: 560px) { summary .count { display: none; } }
+
+.pmetrics.cols-2 { grid-template-columns: repeat(2, 1fr); }
+.pmetrics.cols-1 { grid-template-columns: minmax(0, 340px); }
+@media (max-width: 560px) { .pmetrics.cols-2, .pmetrics.cols-1 { grid-template-columns: 1fr; } }
