@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>사고는 시스템처럼, 협업은 온돌처럼 · 박보라</title>
 <meta name="description" content="결제·인증·소셜·통계 도메인을 구축부터 운영까지 맡아 온 백엔드 개발자 박보라의 이력서입니다.">
-<meta property="og:title" content="박보라 · 백엔드 개발자">
-<meta property="og:description" content="결제와 계정처럼 서비스의 중심이 되는 기능을 끝까지 책임져 온 백엔드 개발자입니다.">
+<meta property="og:title" content="사고는 시스템처럼, 협업은 온돌처럼 · 박보라">
+<meta property="og:description" content="결제와 계정처럼 서비스의 중심이 되는 기능을 맡아, 끝까지 책임져 온 백엔드 개발자입니다.">
 <meta property="og:type" content="profile">
 <script>(function(){var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');})();</script>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,8 +26,9 @@
       <a href="#intro">01 INTRO</a>
       <a href="#career">02 CAREER</a>
       <a href="#work">03 WORK</a>
-      <a href="#project">04 PROJECT</a>
+      <a href="#side">04 PROJECT</a>
       <a href="#skills">05 SKILLS</a>
+      <a href="#edu">06 EDUCATION</a>
     </div>
   </nav>
 
@@ -58,34 +59,32 @@
         <p>설계할 때는 같은 요청이 동시에 들어오거나 여러 서버가 같은 일을 하는 상황을 먼저 따집니다. 정답처럼 보이는 기술보다 지금 서비스 규모에 맞는 방식을 고르고, 그 선택으로 무엇을 감수하는지 분명히 합니다. 그리고 만든 기능이 사용자 이탈, 고객 문의, 비용에 어떤 차이를 만들지까지 함께 생각합니다.</p>
         <p>여기서 끝나지 않고 사용자 경험까지 기획합니다. 이메일 입력과 중복 확인을 거쳐야 했던 가입 과정을 버튼 한 번으로 줄이자고 제안해, 실제 앱에 반영했습니다.</p>
       </div>
-
       <p class="pullquote">더 많은 사람이 믿고 쓰는 서비스에서도, 그 아래를 단단하고 따뜻하게 받치는 개발자가 되고 싶습니다.</p>
+    </section>
+
+    <section id="career">
+      <div class="sec-head"><span class="sec-num">02</span><span class="sec-title">Career Summary</span><span class="sec-rule"></span></div>
+      <div class="career-row"><span class="career-date">2025.11 — 2026.07</span><div><b>언더핀</b> <span class="career-role">· 백엔드</span><p>결제 · 인증 · 소셜 · 통계</p></div></div>
+      <div class="career-row"><span class="career-date">2022.12 — 2025.03</span><div><b>구우정보기술</b> <span class="career-role">· 백엔드</span><p>정산 · 통계 · 권한</p></div></div>
     </section>
 
     <section id="work">
       <div class="sec-head"><span class="sec-num">03</span><span class="sec-title">Work Experience</span><span class="sec-rule"></span></div>
 
-      <div class="company">
-        <h3>언더핀</h3><span>백엔드 · 2025.11 — 2026.07</span>
-      </div>
+      <div class="company"><h3>언더핀</h3><span>백엔드 · 2025.11 — 2026.07</span></div>
 
       <article class="project">
         <h4>인앱결제 및 환불 처리 시스템 구축</h4>
         <p class="meta">2026.02 — 2026.05 · 5명 · 결제 도메인 주 담당</p>
         <p class="summary-line">앱 내 재화를 구글·애플 스토어 결제로 팔면서, 환불이 나도 재화가 중복 지급되거나 회수되지 않는 사고를 막아야 했습니다. 결제 검증부터 환불 재화 회수까지 돈과 재화가 어긋나지 않는 구조를 설계했습니다.</p>
-
         <div class="pmetrics">
           <div><b>0건</b><span>재화 이중 차감 사고</span></div>
           <div><b>1회 ↓</b><span>정상 결제 1건당 DB 쿼리</span></div>
           <div><b>자동화</b><span>스토어 직접 환불 건 재화 회수</span></div>
         </div>
-
-        <ul class="stack">
-          <li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Aurora PostgreSQL</li><li>Google Play Developer API</li><li>App Store Server API</li><li>GCP Pub/Sub</li>
-        </ul>
-
+        <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Aurora PostgreSQL</li><li>Google Play Developer API</li><li>App Store Server API</li><li>GCP Pub/Sub</li></ul>
         <details>
-          <summary>상세 보기</summary>
+          <summary>상세 보기<span class="count">한 일 6 · 결과 5</span></summary>
           <div class="detail">
             <h5>한 일</h5>
             <ul>
@@ -102,20 +101,190 @@
               <li>스토어 직접 환불 건의 재화 회수를 자동화해, 수동 대응 없이 무상 재화가 빠져나가는 경로 차단</li>
               <li>구글 3일 내 구매 승인과 애플 소비 정보 회신을 연동해, 자동 환불·재화 소진 후 환불로 인한 매출 손실 위험에 대응</li>
               <li>중복 확인용 조회를 없애 정상 결제 1건당 DB 쿼리 1회 감소, 중복 재요청도 오류 없이 처리</li>
+              <li>환경별 스토어 인증 키 관리를 정비해 인증 오류로 결제 검증이 실패하던 문제를 해소하고, 결제 후 미지급·자동 환불로 이어질 수 있는 위험 제거</li>
             </ul>
           </div>
         </details>
       </article>
 
-      <article class="project" style="opacity:.42">
+      <article class="project">
         <h4>소셜 로그인·계정 연동 및 탈퇴·개인정보 파기 정책 구축</h4>
         <p class="meta">2025.11 — 2026.04 · 5명 · 인증·계정 도메인 주 담당</p>
-        <p class="summary-line">※ 나머지 프로젝트 7개는 같은 형식으로 채워집니다. 이번 미리보기에서는 첫 번째 카드만 완성했습니다.</p>
+        <p class="summary-line">구글·애플 간편 로그인을 도입하면서 기존 이메일 회원과 계정이 겹치지 않아야 했고, 탈퇴 회원의 재가입과 개인정보를 정책·앱스토어 요건에 맞게 처리해야 했습니다. 가입부터 탈퇴 후 개인정보 파기까지 계정의 전 생애주기를 전담해 설계했습니다.</p>
+        <div class="pmetrics">
+          <div><b>60분 1회</b><span>로그인마다 하던 공개키 조회</span></div>
+          <div><b>3 → 1</b><span>로그인 경로별 탈퇴 판단 로직</span></div>
+          <div><b>12개 항목</b><span>탈퇴 30일 후 매일 자동 파기</span></div>
+        </div>
+        <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Spring Security</li><li>OIDC</li><li>JWT</li><li>Redis (ElastiCache Valkey)</li><li>Aurora PostgreSQL</li><li>ShedLock</li></ul>
+        <details>
+          <summary>상세 보기<span class="count">한 일 6 · 결과 6</span></summary>
+          <div class="detail">
+            <h5>한 일</h5>
+            <ul>
+              <li>구글·애플 로그인 토큰의 서명·발급처·만료를 서버에서 직접 검증하고, 공개키에 1시간 캐시와 3초 타임아웃 적용</li>
+              <li>이메일 대신 변하지 않는 소셜 고유 ID로 계정을 식별하고, 같은 이메일의 기존 회원은 인증된 이메일일 때만 사용자 확인을 거쳐 연동</li>
+              <li>3개 로그인 경로의 탈퇴 판단을 하나의 로직으로 묶어 7일 내 복구·30일 재가입 제한을 일관 적용하고, 정책 변경 지점을 단일화</li>
+              <li>탈퇴 30일 후 개인정보 12개 항목을 DB 제약을 지키는 값으로 덮어써 매일 자동 파기하고, 탈퇴 시 구글 연결 해제와 애플 토큰 철회 처리</li>
+              <li>재화 이관과 개인정보 파기를 단계별 배치로 분리하고, 분산 잠금으로 다중 서버에서도 단일 실행 보장</li>
+              <li>비밀번호는 BCrypt와 Pepper로 저장하고, 재설정 요청에는 가입 여부와 관계없이 동일한 응답을 주며 소셜 가입자에게는 가입 수단 안내</li>
+            </ul>
+            <h5>결과</h5>
+            <ul>
+              <li>위조 토큰을 이용한 계정 탈취 경로를 막아 회원 재화를 보호하고, 공개키 캐시로 로그인 검증 대부분을 외부 호출 없이 처리해 구글·애플 지연 시에도 로그인 가용성 유지</li>
+              <li>계정 오연동과 중복 계정을 막아 결제·포인트·활동 이력을 한 계정에 모으고, 계정 중복 문의 요인 차단</li>
+              <li>재가입 시 오류로 막히던 화면을 정책 안내로 바꾸고, 가입 혜택을 노린 탈퇴·재가입 반복을 막아 마케팅 비용 누수 차단</li>
+              <li>실수로 탈퇴한 회원은 로그인만으로 복구되도록 처리</li>
+              <li>개인정보 파기를 수작업 없이 이행해 미파기 리스크를 줄이고, 앱스토어 계정 삭제 요건을 충족해 심사 반려 위험 제거</li>
+              <li>서버를 늘려도 재화 중복 이관이나 파기 순서 역전 없이, 운영 개입 없는 탈퇴 처리</li>
+            </ul>
+          </div>
+        </details>
       </article>
 
+      <article class="project">
+        <h4>팔로우·차단 소셜 관계 및 활동 알림 시스템 구축</h4>
+        <p class="meta">2025.11 — 2026.02 · 소셜·알림 도메인 주 담당</p>
+        <p class="summary-line">팔로우·좋아요·댓글 활동을 알려 재방문을 유도하되, 관계가 자주 바뀌는 소셜 기능에서 중복·원치 않는 알림과 iOS 푸시 유실을 막아야 했습니다. 관계 설계부터 알림 생성, 수신 설정, 푸시 발송까지 전담했습니다.</p>
+        <div class="pmetrics">
+          <div><b>9종</b><span>카테고리별로 켜고 끄는 알림</span></div>
+          <div><b>수신 복구</b><span>버려지던 iOS 백그라운드 푸시</span></div>
+          <div><b>서버 수정 0</b><span>알림 문구 변경·언어 추가</span></div>
+        </div>
+        <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Aurora PostgreSQL (JSONB)</li><li>FCM</li></ul>
+        <details>
+          <summary>상세 보기<span class="count">한 일 6 · 결과 6</span></summary>
+          <div class="detail">
+            <h5>한 일</h5>
+            <ul>
+              <li>팔로우를 끊었다 다시 맺어도 관계가 꼬이지 않도록, 요청·수락·해제를 관계의 상태 변화로 관리하고 끊긴 시점을 남기도록 테이블 설계</li>
+              <li>팔로워·팔로잉 최신순, 나를 차단한 사용자 조회, 안 읽은 알림 수 등 실제 조회 패턴에 맞춰 복합·부분 인덱스를 설계해, 목록이 길어져도 정렬 없이 필요한 개수만 읽도록 구성</li>
+              <li>차단한 사용자와 다시 연결되지 않도록, 차단 시 양방향 팔로우를 함께 끊고 어느 쪽이 차단했든 이후 팔로우를 막도록 설계</li>
+              <li>알림 저장이나 푸시 발송이 실패해도 팔로우·댓글 같은 핵심 기능이 롤백되지 않도록 도메인 이벤트로 분리하고, 상태가 실제로 바뀔 때만 알림을 발행</li>
+              <li>iOS 백그라운드 푸시가 버려지지 않도록 APNs 규격 헤더를 반영하고, 무효 토큰은 발송 직후 정리하며, 블로킹 방식의 Firebase SDK 호출은 별도 스레드로 분리해 WebFlux 이벤트 루프를 보호</li>
+              <li>서버는 알림 종류와 데이터만 보내고 앱이 언어별 문구를 구성하는 규격으로 다국어에 대응하고, 알림 종류별 수신 설정 제공</li>
+            </ul>
+            <h5>결과</h5>
+            <ul>
+              <li>팔로워 수를 중복 없이 정확하게 유지해 사용자가 믿을 수 있는 소셜 지표를 확보</li>
+              <li>관계가 끊긴 시점을 남겨 관련 고객 문의에 바로 대응할 수 있는 기반 마련</li>
+              <li>팔로워가 많은 사용자도 목록을 깊이 내리거나 알림 뱃지를 확인할 때 느려지지 않도록 해, 데이터가 쌓여도 사용 경험이 유지되는 기반 마련</li>
+              <li>차단한 상대와 다시 연결되는 경로를 막아 원치 않는 접촉으로 인한 이탈과 신고 요인 차단</li>
+              <li>알림 장애가 핵심 활동에 번지지 않게 하고, 반복 클릭과 재팔로우로 쌓이던 중복 알림을 막아 알림 피로도를 낮춤</li>
+              <li>알림 문구 변경과 언어 추가를 서버 수정 없이 앱에서 처리할 수 있게 하고, 알림 9종을 카테고리별로 켜고 끌 수 있게 제공</li>
+            </ul>
+          </div>
+        </details>
+      </article>
+
+      <article class="project">
+        <h4>서비스 통계 수집 파이프라인 및 앱 업데이트 정책 구축</h4>
+        <p class="meta">2026.05 — 2026.07 · 5명 · 통계 파이프라인·앱 업데이트 정책 전담</p>
+        <p class="summary-line">게시글 조회·노출·시청 이벤트를 발생할 때마다 DB에 바로 쓰는 구조라, 트래픽이 몰릴수록 DB 부담과 지표 부풀리기 위험이 커졌습니다. 수집부터 집계, DB 반영까지 파이프라인 전반을 다시 설계했습니다.</p>
+        <div class="pmetrics">
+          <div><b>1회 → 0회</b><span>게시글 상세 조회의 DB 쓰기</span></div>
+          <div><b>단일 실행</b><span>여러 서버가 동시 집계해도 보장</span></div>
+          <div><b>묶음 전송</b><span>행동마다 부르던 서버 요청</span></div>
+        </div>
+        <ul class="stack"><li>Kotlin 1.9 (Coroutines)</li><li>Spring Boot 3.4 (WebFlux)</li><li>Redis (ElastiCache Valkey)</li><li>Aurora PostgreSQL</li></ul>
+        <details>
+          <summary>상세 보기<span class="count">한 일 5 · 결과 5</span></summary>
+          <div class="detail">
+            <h5>한 일</h5>
+            <ul>
+              <li>이벤트가 몰려도 DB 부담이 함께 늘지 않도록, 이벤트를 바로 저장하지 않고 모아서 게시글 단위로 합산해 주기적으로 반영하도록 설계하고, 별도 메시지 시스템 대신 현재 인프라 규모에 맞는 방식을 택해 짧은 반영 지연을 감수</li>
+              <li>여러 서버가 동시에 집계해도 통계가 빠지거나 두 번 쌓이지 않도록, 쌓인 이벤트를 한 서버만 통째로 가져가 처리하도록 설계</li>
+              <li>새로고침 반복으로 지표가 부풀지 않도록 같은 사용자의 반복 행동은 일정 시간 한 번만 집계하되, 시청 시간은 빠짐없이 쌓이도록 두 지표의 기준을 분리</li>
+              <li>앱이 행동마다 서버를 부르지 않도록 통계 전송을 묶음 방식으로 통합하고, 게시글별 반영을 독립적으로 처리해 일부 실패가 전체 집계를 멈추지 않도록 구성</li>
+              <li>출시 후 치명적인 버그나 보안 문제가 생겨도 사용자를 안전한 버전으로 이끌 수 있도록, 앱 실행 시 강제·선택 업데이트를 단계별로 판단하고 잘못된 버전 정책은 등록 단계에서 막도록 설계</li>
+            </ul>
+            <h5>결과</h5>
+            <ul>
+              <li>게시글 상세 조회의 DB 쓰기를 1회에서 0회로 없애, 사용자가 몰려도 화면 로딩이 느려지지 않게 하고 DB 증설 없이 트래픽을 감당할 수 있어 인프라 비용 증가 요인 차단</li>
+              <li>사용자 증가에 맞춰 서버를 늘려도 통계가 틀어지지 않아, 확장할 때마다 데이터를 보정하는 운영 비용 없이 믿을 수 있는 지표 유지</li>
+              <li>조회수 부풀리기를 막아 크리에이터와 사용자가 믿을 수 있는 공정한 인기 지표를 만들고, 실제 시청 시간을 콘텐츠 경쟁력 판단 데이터로 확보</li>
+              <li>사용자 기기의 배터리·데이터 소모를 줄여 앱 사용 경험을 개선하고, 서버가 처리할 요청 수를 줄여 트래픽 비용 절감</li>
+              <li>치명적인 버그가 생겨도 즉시 강제 업데이트로 문제 버전 사용자를 줄여, 장애가 길어져 생기는 사용자 이탈과 스토어 평점 하락 위험 차단</li>
+            </ul>
+          </div>
+        </details>
+      </article>
+
+      <div class="company"><h3>구우정보기술</h3><span>백엔드 · 2022.12 — 2025.03</span></div>
+
+      <article class="project minor">
+        <h4>인사·정산 도메인 백엔드 개발</h4>
+        <p class="meta">2022.12 — 2025.03 · 인사시스템 플랫폼, 임원 인사 플랫폼, 물류 운영 시스템</p>
+        <p class="summary-line">근태·급여·정산처럼 숫자가 맞아야 하는 업무를 자동화하고, 대량 조회로 느려지던 화면의 병목을 걷어냈습니다. 권한이 자주 바뀌는 조직에서 역할 기반 접근 제어를 설계한 경험도 이 시기에 쌓았습니다.</p>
+        <ul class="stack"><li>Java</li><li>Spring Boot</li><li>JPA / Hibernate</li><li>Spring Security</li><li>MySQL</li><li>MS SQL</li><li>Jenkins</li></ul>
+        <details>
+          <summary>상세 보기<span class="count">한 일 5</span></summary>
+          <div class="detail">
+            <h5>한 일</h5>
+            <ul>
+              <li>급여 흐름(계산 → 마감 → 전표처리)을 상태 기반 전이 구조로 모델링하고, 근태·급여·근무편성 업무를 자동화하는 핵심 API와 도메인 구조를 설계</li>
+              <li>JPA 사용 중 발생하던 N+1과 반복 조회 병목을 쿼리 튜닝·인덱싱으로 해소해, 대용량 급여 데이터 처리를 안정화</li>
+              <li>대기업 계열사의 임원 인사·성과 데이터를 조건별로 분석하는 통계 API를 설계하고, KPI 항목과 분석 기준 조합에 대응하는 다차원 통계 처리 로직을 구현</li>
+              <li>다단계 사용자 등급 구조를 반영해 조직 단위·역할 기반 인가 모델을 설계하고, 운영 중 권한 조정이 잦은 환경에 유연하게 대응하는 접근 제어 로직을 구현</li>
+              <li>정산 로직의 오류 조건을 재정의하고 테스트 기반으로 개선해 금전 데이터의 정합성을 확보하고, 현장 태블릿 업무에서 입력 오류가 잦던 구간의 UI 상태 전이를 다시 설계</li>
+            </ul>
+          </div>
+        </details>
+      </article>
     </section>
 
-    <footer>© 2026 박보라 · 이 페이지는 의존성 없는 HTML과 CSS로 만들었습니다</footer>
+    <section id="side">
+      <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">Personal Project</span><span class="sec-rule"></span></div>
+      <article class="project">
+        <h4>장애 로그 AI 분석 자동화<span class="badge">진행 중</span></h4>
+        <p class="meta">2026.05 — 진행 중 · 개인 프로젝트</p>
+        <p class="summary-line">에러 로그가 쌓이면 AI가 원인과 조치를 요약해 Slack으로 알려 주는 장애 대응 자동화입니다. 직접 운영해 보며 드러난 한계를 바탕으로, 핵심 흐름을 백엔드 서버로 옮겨 재설계하고 있습니다.</p>
+        <ul class="stack"><li>Spring Boot 4 (Java 17)</li><li>Loki</li><li>Prometheus</li><li>Grafana Alerting</li><li>n8n</li><li>Google Gemini</li><li>Slack API</li><li>Docker Compose</li></ul>
+        <details>
+          <summary>상세 보기<span class="count">한 일 5 · 결과 3</span></summary>
+          <div class="detail">
+            <h5>한 일</h5>
+            <ul>
+              <li>Logback에서 Loki로 로그를 바로 전송하고 앱·호스트·로그 레벨 라벨을 붙여, 에러 로그만 골라 조회할 수 있게 구성</li>
+              <li>Docker Compose로 Prometheus·Loki·Grafana·n8n을 한 번에 띄우는 로컬 관측 환경 구성</li>
+              <li>Grafana 알림을 웹훅으로 받아, 해결된 알림과 로그가 없는 알림은 건너뛰고 실제 장애일 때만 AI 분석을 실행하도록 흐름 구성</li>
+              <li>알림 시간대의 에러 로그를 Loki에서 조회해 에러 요약·원인 분석·조치 방안 형식으로 AI에 전달하고, 결과를 Slack 형식으로 바꿔 발송</li>
+              <li>테스트용 엔드포인트로 NPE·재고 부족·커넥션 고갈 에러를 반복 발생시켜 전체 흐름을 검증</li>
+            </ul>
+            <h5>결과</h5>
+            <ul>
+              <li>에러 발생부터 원인 분석 리포트까지, 사람이 로그를 열어 보지 않아도 Slack으로 전달되는 흐름을 구축하고 실제 발송까지 확인</li>
+              <li>운영해 보며 AI 호출이 실패하면 알림 전체가 끊기는 문제, 같은 에러마다 AI를 반복 호출하는 문제, 비용이 보이지 않아 사용량을 소진한 뒤에야 알게 되는 문제를 발견</li>
+              <li>발견한 문제를 재설계 과제로 정리해, 중복 알림 무시·같은 에러 묶기·AI 실패 시 원본 알림 발송·실행 이력과 비용 기록을 갖춘 백엔드 서버로 재구현 진행 중</li>
+            </ul>
+          </div>
+        </details>
+      </article>
+    </section>
+
+    <section id="skills">
+      <div class="sec-head"><span class="sec-num">05</span><span class="sec-title">Skills</span><span class="sec-rule"></span></div>
+      <div class="skill-group"><h4>Language</h4><p>Kotlin (Coroutines), Java</p></div>
+      <div class="skill-group"><h4>Framework</h4><p>Spring Boot, Spring WebFlux, Spring Security, JPA / Hibernate</p></div>
+      <div class="skill-group"><h4>Data</h4><p>Aurora PostgreSQL, Redis (ElastiCache Valkey), MySQL, MS SQL</p></div>
+      <div class="skill-group"><h4>Integration</h4><p>Google Play Developer API, App Store Server API, OIDC / JWT, FCM, GCP Pub/Sub</p></div>
+      <div class="skill-group"><h4>Ops</h4><p>Docker Compose, Jenkins, Git / GitHub, ShedLock, Loki / Prometheus / Grafana</p></div>
+    </section>
+
+    <section id="edu">
+      <div class="sec-head"><span class="sec-num">06</span><span class="sec-title">Education &amp; Certifications</span><span class="sec-rule"></span></div>
+      <div class="edu"><h4>Education</h4><ul>
+        <li>부산외국어대학교 · 2012.02 — 2016.02</li>
+        <li>주전공 독일어학과 / 복수전공 영상미디어학부 / 부전공 외국어로서의 한국어교육</li>
+      </ul></div>
+      <div class="edu"><h4>Certifications</h4><ul>
+        <li>컴퓨터활용능력 2급 · 대한상공회의소 · 2021.12</li>
+        <li>GOETHE-ZERTIFIKAT B1 · Goethe-Institut · 2017.09</li>
+        <li>한국어 교원 자격증 · 문화체육관광부 · 2016.09</li>
+      </ul></div>
+    </section>
+
+    <footer>© 2026 박보라 · 의존성 없는 HTML과 CSS로 만들었습니다</footer>
 
   </main>
 </div>
