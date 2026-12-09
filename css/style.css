@@ -113,6 +113,10 @@ section { padding: 68px 0 0; }
 .sec-num { font-family: var(--mono); font-size: 12px; color: var(--accent); letter-spacing: 0.1em; }
 .sec-title { font-family: var(--mono); font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); }
 .sec-rule { flex: 1; height: 1px; background: var(--rule); }
+.expand-all { align-self: center; display: inline-flex; align-items: center; gap: 8px; background: none; border: 0; padding: 4px 0; cursor: pointer; font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; color: var(--muted); transition: color .15s; }
+.expand-all .sign { color: var(--accent); font-size: 15px; line-height: 1; width: 1ch; text-align: center; }
+.expand-all:hover { color: var(--accent); }
+.expand-all:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
 .body-copy p { margin: 0 0 18px; word-break: keep-all; }
 
 /* ---------- company ---------- */
@@ -173,7 +177,7 @@ footer { margin-top: 80px; border-top: 1px solid var(--rule); padding: 28px 0 70
 @media print {
   :root { --paper: #fff; --ink: #000; --muted: #444; --rule: #ccc; --accent: #000; }
   body { font-size: 10.5pt; line-height: 1.55; }
-  .toggle, .rail, .contact { display: none !important; }
+  .toggle, .rail, .contact, .expand-all { display: none !important; }
   .layout { grid-template-columns: 1fr; }
   details { border: 0; padding-top: 0; }
   details[open] summary, summary { display: none; }

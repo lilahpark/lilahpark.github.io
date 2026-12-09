@@ -80,7 +80,7 @@
     </section>
 
     <section id="work">
-      <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">Work Experience</span><span class="sec-rule"></span></div>
+      <div class="sec-head"><span class="sec-num">04</span><span class="sec-title">Work Experience</span><span class="sec-rule"></span><button type="button" class="expand-all" id="expand-all"><span class="label">전체 펼치기</span><span class="sign">+</span></button></div>
 
       <div class="company"><h3>언더핀</h3><span>백엔드 · 2025.11 — 2026.07</span></div>
 
@@ -94,7 +94,7 @@
           <div><b>자동화</b><span>스토어 직접 환불 건 재화 회수</span></div>
         </div>
         <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Aurora PostgreSQL</li><li>Google Play Developer API</li><li>App Store Server API</li><li>GCP Pub/Sub</li></ul>
-        <details>
+        <details open>
           <summary>상세 보기<span class="count">Experience 6 · Achievement 5</span></summary>
           <div class="detail">
             <h5>Experience</h5>
@@ -128,7 +128,7 @@
           <div><b>12개 항목</b><span>탈퇴 30일 후 매일 자동 파기</span></div>
         </div>
         <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Spring Security</li><li>OIDC</li><li>JWT</li><li>Redis (ElastiCache Valkey)</li><li>Aurora PostgreSQL</li><li>ShedLock</li></ul>
-        <details>
+        <details open>
           <summary>상세 보기<span class="count">Experience 6 · Achievement 6</span></summary>
           <div class="detail">
             <h5>Experience</h5>
@@ -163,7 +163,7 @@
           <div><b>서버 수정 0</b><span>알림 문구 변경·언어 추가</span></div>
         </div>
         <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Aurora PostgreSQL (JSONB)</li><li>FCM</li></ul>
-        <details>
+        <details open>
           <summary>상세 보기<span class="count">Experience 6 · Achievement 6</span></summary>
           <div class="detail">
             <h5>Experience</h5>
@@ -198,7 +198,7 @@
           <div><b>묶음 전송</b><span>행동마다 부르던 서버 요청</span></div>
         </div>
         <ul class="stack"><li>Kotlin 1.9 (Coroutines)</li><li>Spring Boot 3.4 (WebFlux)</li><li>Redis (ElastiCache Valkey)</li><li>Aurora PostgreSQL</li></ul>
-        <details>
+        <details open>
           <summary>상세 보기<span class="count">Experience 5 · Achievement 5</span></summary>
           <div class="detail">
             <h5>Experience</h5>
@@ -374,6 +374,22 @@ tg.addEventListener('click', function () {
 });
 var m = document.getElementById('mail-link');
 m.href = 'mailto:' + m.dataset.u + '@' + m.dataset.d;
+var ds = document.querySelectorAll('details');
+var ex = document.getElementById('expand-all');
+function allOpen() { return Array.prototype.every.call(ds, function (d) { return d.open; }); }
+function syncExpand() {
+  var o = allOpen();
+  ex.querySelector('.label').textContent = o ? '전체 접기' : '전체 펼치기';
+  ex.querySelector('.sign').textContent = o ? '\u2013' : '+';
+  ex.setAttribute('aria-expanded', o);
+}
+ex.addEventListener('click', function () {
+  var o = !allOpen();
+  ds.forEach(function (d) { d.open = o; });
+  syncExpand();
+});
+ds.forEach(function (d) { d.addEventListener('toggle', syncExpand); });
+syncExpand();
 window.addEventListener('beforeprint', function () {
   document.querySelectorAll('details').forEach(function (d) { d.open = true; });
 });
