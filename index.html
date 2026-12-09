@@ -69,7 +69,7 @@
       <div class="skill-group"><h4>Framework</h4><p>Spring Boot, Spring WebFlux, Spring Security, JPA / Hibernate</p></div>
       <div class="skill-group"><h4>Data</h4><p>Aurora PostgreSQL, Redis (ElastiCache Valkey), MySQL, MS SQL</p></div>
       <div class="skill-group"><h4>Integration</h4><p>Google Play Developer API, App Store Server API, OIDC / JWT, FCM, GCP Pub/Sub</p></div>
-      <div class="skill-group"><h4>AI</h4><p>LLM API 연동(Google Gemini), 분석 프롬프트 설계, 알림 조건 분기·Slack 연동</p></div>
+      <div class="skill-group"><h4>AI</h4><p>LLM API 연동(Claude), 분석 프롬프트 설계, 알림 조건 분기·Slack 연동</p></div>
       <div class="skill-group"><h4>Ops</h4><p>Docker Compose, Jenkins, Git / GitHub, ShedLock, Loki / Prometheus / Grafana</p></div>
     </section>
 
@@ -320,12 +320,12 @@
         <h4>장애 로그 AI 분석 자동화<span class="badge">진행 중</span></h4>
         <p class="meta">2026.05 — 진행 중 · 개인 프로젝트</p>
         <p class="summary-line">에러 로그가 쌓이면 AI가 원인과 조치를 요약해 Slack으로 알려 주는 장애 대응 자동화 (학습 프로젝트, 백엔드 서버로 재설계 진행 중)</p>
-        <ul class="stack"><li>Spring Boot 4 (Java 17)</li><li>Loki</li><li>Prometheus</li><li>Grafana Alerting</li><li>n8n</li><li>Google Gemini</li><li>Slack API</li><li>Docker Compose</li></ul>
+        <ul class="stack"><li>Spring Boot 4 (Java 17)</li><li>Loki</li><li>Prometheus</li><li>Grafana Alerting</li><li>n8n</li><li>Claude (Anthropic API)</li><li>Slack API</li><li>Docker Compose</li></ul>
         <details>
           <summary>상세 보기<span class="count">Implementation 5 · Achievement 3</span></summary>
           <div class="detail">
             <h5>Overview</h5>
-            <p>Spring Boot 앱의 로그와 메트릭을 Loki·Prometheus로 모으고, Grafana 알림이 발생하면 n8n 워크플로우가 해당 시간대 에러 로그를 조회해 Gemini로 분석한 뒤 Slack에 리포트를 보내는 구조. 직접 운영해 보며 드러난 한계를 바탕으로, 핵심 흐름을 백엔드 서버로 옮겨 재설계하고 있음</p>
+            <p>Spring Boot 앱의 로그와 메트릭을 Loki·Prometheus로 모으고, Grafana 알림이 발생하면 n8n 워크플로우가 해당 시간대 에러 로그를 조회해 Claude로 분석한 뒤 Slack에 리포트를 보내는 구조. 직접 운영해 보며 드러난 한계를 바탕으로, 핵심 흐름을 백엔드 서버로 옮겨 재설계하고 있음</p>
             <h5>Key Responsibilities &amp; Implementation</h5>
             <ul>
               <li>Logback에서 Loki로 로그를 바로 전송하고 앱·호스트·로그 레벨 라벨을 붙여, 에러 로그만 골라 조회할 수 있게 구성</li>
