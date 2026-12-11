@@ -319,26 +319,26 @@
       <article class="project">
         <h4>장애 로그 AI 분석 자동화<span class="badge">진행 중</span></h4>
         <p class="meta">2026.05 — 진행 중 · 개인 프로젝트</p>
-        <p class="summary-line">에러 로그가 쌓이면 AI가 원인과 조치를 요약해 Slack으로 알려 주는 장애 대응 자동화 (학습 프로젝트, 백엔드 서버로 재설계 진행 중)</p>
-        <ul class="stack"><li>Spring Boot 4 (Java 17)</li><li>Loki</li><li>Prometheus</li><li>Grafana Alerting</li><li>n8n</li><li>Claude (Anthropic API)</li><li>Slack API</li><li>Docker Compose</li></ul>
+        <p class="summary-line">에러를 원인별로 묶어 원인마다 한 번만 AI 분석을 요청하고 Slack으로 알리는 장애 분석 자동화. 로그를 잘라 보내던 기존 방식에서 일부 에러가 분석에서 빠지던 문제를 백엔드 수집 API로 재설계하고, 동시 요청 처리 방식을 k6로 비교 측정</p>
+        <ul class="stack"><li>Spring Boot 4 (Java 17)</li><li>MySQL</li><li>Flyway</li><li>k6</li><li>Loki</li><li>Prometheus</li><li>Grafana Alerting</li><li>n8n</li><li>Claude (Anthropic API)</li><li>Slack API</li><li>Docker Compose</li></ul>
         <details>
           <summary>상세 보기<span class="count">Implementation 5 · Achievement 3</span></summary>
           <div class="detail">
             <h5>Overview</h5>
-            <p>Spring Boot 앱의 로그와 메트릭을 Loki·Prometheus로 모으고, Grafana 알림이 발생하면 n8n 워크플로우가 해당 시간대 에러 로그를 조회해 Claude로 분석한 뒤 Slack에 리포트를 보내는 구조. 직접 운영해 보며 드러난 한계를 바탕으로, 핵심 흐름을 백엔드 서버로 옮겨 재설계하고 있음</p>
+            <p>Spring Boot 앱의 에러를 수집 API가 원인별로 묶어 MySQL에 저장하고, 새 원인이 생길 때만 Claude로 분석해 Slack에 보내는 구조. 처음에는 Grafana 알림을 받은 n8n이 Loki 로그를 잘라 Claude에 보내는 방식으로 만들었으나, 에러 종류가 많으면 일부가 분석에서 빠지는 한계를 테스트로 확인해 핵심 흐름을 백엔드 서버로 재설계함</p>
             <h5>Key Responsibilities &amp; Implementation</h5>
             <ul>
-              <li>Logback에서 Loki로 로그를 바로 전송하고 앱·호스트·로그 레벨 라벨을 붙여, 에러 로그만 골라 조회할 수 있게 구성</li>
-              <li>Docker Compose로 Prometheus·Loki·Grafana·n8n을 한 번에 띄우는 로컬 관측 환경 구성</li>
-              <li>Grafana 알림을 웹훅으로 받아, 해결된 알림과 로그가 없는 알림은 건너뛰고 실제 장애일 때만 AI 분석을 실행하도록 흐름 구성</li>
-              <li>알림 시간대의 에러 로그를 Loki에서 조회해 에러 요약·원인 분석·조치 방안 형식으로 AI에 전달하고, 결과를 Slack 형식으로 바꿔 발송</li>
-              <li>테스트용 엔드포인트로 NPE·재고 부족·커넥션 고갈 에러를 반복 발생시켜 전체 흐름을 검증</li>
+              <li>에러를 예외 종류와 첫 앱 코드 위치로 묶어 원인당 한 행만 MySQL에 저장하고, 같은 원인은 건수만 누적하는 수집 API 구현</li>
+              <li>원인 키 UNIQUE와 upsert 한 문장으로 새 원인 판정과 저장을 합쳐, 새 원인일 때만 AI 분석 요청</li>
+              <li>분석은 커밋이 확정된 뒤 전용 스레드에서 비동기로 실행하고, 성공한 분석만 Slack으로 전송</li>
+              <li>AI 호출부를 인터페이스로 분리해 부하 테스트는 가짜 구현으로 비용 없이 진행</li>
+              <li>Grafana 알림 → n8n → Loki 조회 → Claude → Slack으로 이어지는 기존 흐름과 관측 환경(Docker Compose) 구성</li>
             </ul>
             <h5>Achievement</h5>
             <ul>
-              <li>에러 발생부터 원인 분석 리포트까지, 사람이 로그를 열어 보지 않아도 Slack으로 전달되는 흐름을 구축하고 실제 발송까지 확인</li>
-              <li>운영해 보며 AI 호출이 실패하면 알림 전체가 끊기는 문제, 같은 에러마다 AI를 반복 호출하는 문제, 비용이 보이지 않아 사용량 소진을 실패한 뒤에야 알게 되는 문제를 발견</li>
-              <li>발견한 문제를 재설계 과제로 정리해, 중복 알림 무시·같은 에러 묶기·AI 실패 시 원본 알림 발송·실행 이력과 비용 기록을 갖춘 백엔드 서버로 재구현 진행 중</li>
+              <li>같은 에러 묶음에서 기존 방식은 10종 중 2종만 분석되던 것을 10종 모두 분석 요청하도록 개선 (기존 규칙을 재현해 계산, 실제 Slack에서도 3종 중 2종 → 3종 확인)</li>
+              <li>동시 사용자 50명·60초(회당 약 11만 요청)로 두 방식을 번갈아 3회씩 비교: 조회 후 저장 방식은 회당 AI 중복 호출 14~19회, DB 데드락으로 요청 9~14건 실패 / upsert 방식은 6회 모두 중복 0·실패 0</li>
+              <li>테스트 중 에러 1회에 리포트가 2번 가는 문제를 발견해, 알림 규칙의 '데이터 없음' 상태가 따로 알림을 보내던 것이 원인임을 확인하고 제거</li>
             </ul>
           </div>
         </details>
