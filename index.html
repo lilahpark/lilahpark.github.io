@@ -70,7 +70,7 @@
       <div class="skill-group"><h4>Data</h4><p>Aurora PostgreSQL, Redis (ElastiCache Valkey), MySQL, MS SQL</p></div>
       <div class="skill-group"><h4>Integration</h4><p>Google Play Developer API, App Store Server API, OIDC / JWT, FCM, GCP Pub/Sub</p></div>
       <div class="skill-group"><h4>AI</h4><p>Claude Code, Claude API</p></div>
-      <div class="skill-group"><h4>Ops</h4><p>Docker Compose, Jenkins, Git / GitHub, ShedLock, Loki / Prometheus / Grafana</p></div>
+      <div class="skill-group"><h4>Ops</h4><p>GitHub Actions, GHCR, AWS CodeDeploy, CloudWatch, Jenkins, ShedLock, Loki / Prometheus / Grafana</p></div>
     </section>
 
     <section id="career">
@@ -123,8 +123,8 @@
         <p class="meta">2025.11 — 2026.04 · 5명 · 인증·계정 도메인 주 담당</p>
         <p class="summary-line">구글·애플 간편 로그인을 도입하면서 기존 이메일 회원과 계정이 겹치지 않아야 했고, 탈퇴 회원의 재가입과 개인정보를 정책·앱스토어 요건에 맞게 처리해야 했습니다. 가입부터 탈퇴 후 개인정보 파기까지 계정의 전 생애주기를 전담해 설계했습니다.</p>
         <div class="pmetrics">
-          <div><b>60분 1회</b><span>로그인마다 하던 공개키 조회</span></div>
-          <div><b>3 → 1</b><span>로그인 경로별 탈퇴 판단 로직</span></div>
+          <div><b>1시간 1회</b><span>로그인 검증 외부 호출 (공개키 캐시)</span></div>
+          <div><b>3곳 → 1곳</b><span>로그인 경로별 탈퇴 판단 로직</span></div>
           <div><b>12개 항목</b><span>탈퇴 30일 후 매일 자동 파기</span></div>
         </div>
         <ul class="stack"><li>Kotlin 1.9</li><li>Spring Boot 3.4 (WebFlux)</li><li>Spring Security</li><li>OIDC</li><li>JWT</li><li>Redis (ElastiCache Valkey)</li><li>Aurora PostgreSQL</li><li>ShedLock</li></ul>
@@ -189,7 +189,7 @@
       </article>
 
       <article class="project">
-        <h4>서비스 통계 수집 파이프라인 및 앱 업데이트 정책 구축</h4>
+        <h4>게시글 통계 수집 파이프라인 재설계</h4>
         <p class="meta">2026.05 — 2026.07 · 5명 · 통계 수집 파이프라인·앱 업데이트 정책 전담</p>
         <p class="summary-line">게시글 조회·노출·시청 이벤트를 발생할 때마다 DB에 바로 쓰는 구조라, 트래픽이 몰릴수록 DB 부담과 지표 부풀리기 위험이 커졌습니다. 수집부터 집계, DB 반영까지 파이프라인 전반을 다시 설계했습니다.</p>
         <div class="pmetrics">
